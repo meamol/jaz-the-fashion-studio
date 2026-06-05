@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>JAZ The Fashion Studio | Luxury Bridal Boutique Mumbai</title>
+<meta name="description" content="JAZ — Mumbai's most iconic bridal atelier. Bespoke lehengas, designer sarees & couture tailoring. Andheri East."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Tenor+Sans&family=Raleway:wght@200;300;400;500;600;700;900&family=Playfair+Display:ital,wght@0,700;0,900;1,400;1,700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- LOADER -->
+<div id="loader">
+  <div class="ld-inner">
+    <div class="ld-logo">JAZ</div>
+    <div class="ld-tagline">THE FASHION STUDIO</div>
+    <div class="ld-progress"><span id="ld-bar"></span></div>
+  </div>
+</div>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  <div class="tb-wrap">
+    <div class="tb-l">
+      <a href="tel:+919876543210"><i class="fa-solid fa-phone"></i>+91 98765 43210</a>
+      <span class="tb-sep">|</span>
+      <a href="mailto:hello@jazfashion.in"><i class="fa-regular fa-envelope"></i>hello@jazfashion.in</a>
+      <span class="tb-sep">|</span>
+      <span><i class="fa-regular fa-clock"></i>Mon–Sat · 10am – 8pm</span>
+    </div>
+    <div class="tb-r">
+      <a href="https://instagram.com" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      <a href="https://pinterest.com" target="_blank" aria-label="Pinterest"><i class="fa-brands fa-pinterest"></i></a>
+      <a href="https://wa.me/919876543210" target="_blank" class="tb-wa"><i class="fa-brands fa-whatsapp"></i>WhatsApp</a>
+    </div>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav id="nav">
+  <div class="nav-wrap">
+    <a href="#home" class="nav-logo">
+      <span class="nl-1">JAZ</span>
+      <span class="nl-2">THE FASHION STUDIO</span>
+    </a>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="#home" class="nav-a">Home</a></li>
+      <li><a href="#about" class="nav-a">About</a></li>
+      <li><a href="#services" class="nav-a">Services</a></li>
+      <li><a href="#collections" class="nav-a">Collections</a></li>
+      <li><a href="#testimonials" class="nav-a">Reviews</a></li>
+      <li><a href="#contact" class="nav-a">Contact</a></li>
+    </ul>
+    <a href="#booking" class="nav-cta">Book Appointment</a>
+    <button class="nav-ham" id="nav-ham" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <div class="hero-bg">
+    <div class="hero-slide active" style="background-image:url('https://images.unsplash.com/photo-1583391733956-6c78276477e2?w=1920&auto=format&fit=crop&q=90')"></div>
+    <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1614252235316-8c857d38b5f4?w=1920&auto=format&fit=crop&q=90')"></div>
+    <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=1920&auto=format&fit=crop&q=90')"></div>
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-chip"><span class="hc-dot"></span>Andheri East · Mumbai</div>
+    <h1 class="hero-h1">
+      <span class="hh a1">Crafted</span>
+      <span class="hh a2">for <em>Her.</em></span>
+    </h1>
+    <p class="hero-p a3">Bespoke bridal couture &amp; designer ethnic wear for the woman who dares to be extraordinary.</p>
+    <div class="hero-actions a4">
+      <a href="#booking" class="btn-primary">Book Consultation</a>
+      <a href="https://wa.me/919876543210" target="_blank" class="btn-wa"><i class="fa-brands fa-whatsapp"></i>WhatsApp</a>
+      <a href="tel:+919876543210" class="btn-ring" aria-label="Call Now"><i class="fa-solid fa-phone"></i></a>
+    </div>
+    <div class="hero-stats a5">
+      <div class="hs-item"><strong class="hcnt" data-target="2500">0</strong><span>Happy Clients</span></div>
+      <div class="hs-sep"></div>
+      <div class="hs-item"><strong class="hcnt" data-target="850">0</strong><span>Bridal Looks</span></div>
+      <div class="hs-sep"></div>
+      <div class="hs-item"><strong class="hcnt" data-target="12">0</strong><span>Years of Art</span></div>
+    </div>
+  </div>
+  <div class="hero-dots" id="hero-dots">
+    <button class="hd active" data-i="0" aria-label="Slide 1"></button>
+    <button class="hd" data-i="1" aria-label="Slide 2"></button>
+    <button class="hd" data-i="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="hero-scroll">
+    <div class="hs-line"></div>
+    <span>SCROLL</span>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker">
+  <div class="ticker-track">
+    <span>Bridal Couture</span><i class="fa-solid fa-diamond"></i>
+    <span>Designer Sarees</span><i class="fa-solid fa-diamond"></i>
+    <span>Lehenga Collection</span><i class="fa-solid fa-diamond"></i>
+    <span>Custom Tailoring</span><i class="fa-solid fa-diamond"></i>
+    <span>Indo-Western</span><i class="fa-solid fa-diamond"></i>
+    <span>Blouse Designing</span><i class="fa-solid fa-diamond"></i>
+    <span>Party Wear</span><i class="fa-solid fa-diamond"></i>
+    <span>Fashion Consultation</span><i class="fa-solid fa-diamond"></i>
+    <span>Bridal Couture</span><i class="fa-solid fa-diamond"></i>
+    <span>Designer Sarees</span><i class="fa-solid fa-diamond"></i>
+    <span>Lehenga Collection</span><i class="fa-solid fa-diamond"></i>
+    <span>Custom Tailoring</span><i class="fa-solid fa-diamond"></i>
+    <span>Indo-Western</span><i class="fa-solid fa-diamond"></i>
+    <span>Blouse Designing</span><i class="fa-solid fa-diamond"></i>
+    <span>Party Wear</span><i class="fa-solid fa-diamond"></i>
+    <span>Fashion Consultation</span><i class="fa-solid fa-diamond"></i>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about" class="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="about-imgs" data-aos="left">
+        <div class="ai-big">
+          <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=800&auto=format&fit=crop&q=85" alt="Bridal" loading="lazy"/>
+        </div>
+        <div class="ai-sm">
+          <img src="https://images.unsplash.com/photo-1617627143750-4c7a16b93a9d?w=400&auto=format&fit=crop&q=85" alt="Designer" loading="lazy"/>
+        </div>
+        <div class="ai-badge">
+          <div class="aib-n">12+</div>
+          <div class="aib-t">Years of Excellence</div>
+        </div>
+      </div>
+      <div class="about-text" data-aos="right">
+        <div class="sec-tag">Our Story</div>
+        <h2 class="sec-title">Where Every Woman<br>Becomes <em>Iconic</em></h2>
+        <p class="about-script">Crafted with soul. Worn with pride.</p>
+        <p class="about-body">JAZ The Fashion Studio is Mumbai's most celebrated destination for women who believe fashion is a form of self-expression. Born from a passion for perfection, we create bespoke bridal couture, designer ethnic wear and luxury tailoring that makes every woman feel extraordinary.</p>
+        <div class="about-pills">
+          <span><i class="fa-solid fa-check"></i>Bridal Specialisation</span>
+          <span><i class="fa-solid fa-check"></i>Premium Fabrics</span>
+          <span><i class="fa-solid fa-check"></i>Custom Fitting</span>
+          <span><i class="fa-solid fa-check"></i>Personal Styling</span>
+        </div>
+        <a href="#booking" class="btn-primary">Book Consultation</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats-bar">
+  <div class="wrap">
+    <div class="stats-row">
+      <div class="stat" data-aos="up"><strong class="cnt" data-target="2500">0</strong><span>Happy Clients</span></div>
+      <div class="stat-line"></div>
+      <div class="stat" data-aos="up" data-delay="100"><strong class="cnt" data-target="850">0</strong><span>Bridal Looks</span></div>
+      <div class="stat-line"></div>
+      <div class="stat" data-aos="up" data-delay="200"><strong class="cnt" data-target="1200">0</strong><span>Custom Designs</span></div>
+      <div class="stat-line"></div>
+      <div class="stat" data-aos="up" data-delay="300"><strong class="cnt" data-target="12">0</strong><span>Years of Art</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section id="services" class="services">
+  <div class="wrap">
+    <div class="sec-hd" data-aos="up">
+      <div class="sec-tag">What We Create</div>
+      <h2 class="sec-title">Our Signature <em>Services</em></h2>
+      <p class="sec-sub">Each piece is a love letter to the woman wearing it.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc-card" data-aos="up" data-delay="0">
+        <div class="svc-img"><img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=600&auto=format&fit=crop&q=85" alt="Bridal" loading="lazy"/></div>
+        <div class="svc-body"><div class="svc-no">01</div><h3>Bridal Couture</h3><p>Exquisite lehengas &amp; gowns for your most sacred day.</p><a href="#booking" class="svc-link">Enquire <i class="fa-solid fa-arrow-right"></i></a></div>
+      </div>
+      <div class="svc-card" data-aos="up" data-delay="80">
+        <div class="svc-img"><img src="https://images.unsplash.com/photo-1631233859262-0c55e2b90f04?w=600&auto=format&fit=crop&q=85" alt="Saree" loading="lazy"/></div>
+        <div class="svc-body"><div class="svc-no">02</div><h3>Designer Sarees</h3><p>Curated silk, georgette &amp; handloom with artisan blouses.</p><a href="#booking" class="svc-link">Enquire <i class="fa-solid fa-arrow-right"></i></a></div>
+      </div>
+      <div class="svc-card" data-aos="up" data-delay="160">
+        <div class="svc-img"><img src="https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?w=600&auto=format&fit=crop&q=85" alt="Lehenga" loading="lazy"/></div>
+        <div class="svc-body"><div class="svc-no">03</div><h3>Lehenga Collection</h3><p>Statement lehengas with zardozi &amp; hand embroidery.</p><a href="#booking" class="svc-link">Enquire <i class="fa-solid fa-arrow-right"></i></a></div>
+      </div>
+      <div class="svc-card" data-aos="up" data-delay="0">
+        <div class="svc-img"><img src="https://images.unsplash.com/photo-1617627143233-54b90a3d9e5f?w=600&auto=format&fit=crop&q=85" alt="Indo Western" loading="lazy"/></div>
+        <div class="svc-body"><div class="svc-no">04</div><h3>Indo-Western</h3><p>Fusion silhouettes — heritage craft meets modern style.</p><a href="#booking" class="svc-link">Enquire <i class="fa-solid fa-arrow-right"></i></a></div>
+      </div>
+      <div class="svc-card" data-aos="up" data-delay="80">
+        <div class="svc-img"><img src="https://images.unsplash.com/photo-1594463750939-ebb28c3f7f75?w=600&auto=format&fit=crop&q=85" alt="Tailoring" loading="lazy"/></div>
+        <div class="svc-body"><div class="svc-no">05</div><h3>Custom Tailoring</h3><p>Precision bespoke tailoring — every stitch perfected.</p><a href="#booking" class="svc-link">Enquire <i class="fa-solid fa-arrow-right"></i></a></div>
+      </div>
+      <div class="svc-card" data-aos="up" data-delay="160">
+        <div class="svc-img"><img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=600&auto=format&fit=crop&q=85" alt="Party" loading="lazy"/></div>
+        <div class="svc-body"><div class="svc-no">06</div><h3>Party Wear</h3><p>Glamorous ensembles that make you the star every time.</p><a href="#booking" class="svc-link">Enquire <i class="fa-solid fa-arrow-right"></i></a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COLLECTIONS -->
+<section id="collections" class="coll">
+  <div class="wrap">
+    <div class="sec-hd" data-aos="up">
+      <div class="sec-tag">Curated for You</div>
+      <h2 class="sec-title">The <em>Collection</em></h2>
+    </div>
+    <div class="cf-bar" id="cf-bar" data-aos="up">
+      <div class="cf-ink" id="cf-ink"></div>
+      <button class="cf-btn active" data-f="all">All</button>
+      <button class="cf-btn" data-f="bridal">Bridal</button>
+      <button class="cf-btn" data-f="saree">Sarees</button>
+      <button class="cf-btn" data-f="party">Party</button>
+      <button class="cf-btn" data-f="ethnic">Ethnic</button>
+      <button class="cf-btn" data-f="indo">Indo-Western</button>
+      <button class="cf-btn" data-f="festive">Festive</button>
+    </div>
+    <div class="cg-grid" id="cg-grid">
+      <div class="cg" data-c="bridal" data-name="Royal Red Lehenga">
+        <img src="https://images.unsplash.com/photo-1583391733956-6c78276477e2?w=700&auto=format&fit=crop&q=85" alt="Bridal" loading="lazy"/>
+        <div class="cg-over"><span class="cg-cat">Bridal</span><span class="cg-nm">Royal Red Lehenga</span></div>
+        <button class="cg-plus" aria-label="View"><i class="fa-solid fa-plus"></i></button>
+      </div>
+      <div class="cg cg-tall" data-c="saree" data-name="Silk Banarasi">
+        <img src="https://images.unsplash.com/photo-1631233859262-0c55e2b90f04?w=700&auto=format&fit=crop&q=85" alt="Saree" loading="lazy"/>
+        <div class="cg-over"><span class="cg-cat">Sarees</span><span class="cg-nm">Silk Banarasi Drape</span></div>
+        <button class="cg-plus" aria-label="View"><i class="fa-solid fa-plus"></i></button>
+      </div>
+      <div class="cg" data-c="party" data-name="Embellished Gown">
+        <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=700&auto=format&fit=crop&q=85" alt="Party" loading="lazy"/>
+        <div class="cg-over"><span class="cg-cat">Party</span><span class="cg-nm">Embellished Gown</span></div>
+        <button class="cg-plus" aria-label="View"><i class="fa-solid fa-plus"></i></button>
+      </div>
+      <div class="cg cg-tall" data-c="bridal" data-name="Gold Zardozi Lehenga">
+        <img src="https://images.unsplash.com/photo-1614252235316-8c857d38b5f4?w=700&auto=format&fit=crop&q=85" alt="Bridal" loading="lazy"/>
+        <div class="cg-over"><span class="cg-cat">Bridal</span><span class="cg-nm">Gold Zardozi Lehenga</span></div>
+        <button class="cg-plus" aria-label="View"><i class="fa-solid fa-plus"></i></button>
+      </div>
+      <div class="cg" data-c="ethnic" data-name="Chanderi Suit Set">
+        <img src="https://images.unsplash.com/photo-1617627143233-54b90a3d9e5f?w=700&auto=format&fit=crop&q=85" alt="Ethnic" loading="lazy"/>
+        <div class="cg-over"><span class="cg-cat">Ethnic</span><span class="cg-nm">Chanderi Suit Set</span></div>
+        <button class="cg-plus" aria-label="View"><i class="fa-solid fa-plus"></i></button>
+      </div>
+      <div class="cg" data-c="indo" data-name="Cape Palazzo Set">
+        <img src="https://images.unsplash.com/photo-1594463750939-ebb28c3f7f75?w=700&auto=format&fit=crop&q=85" alt="Indo" loading="lazy"/>
+        <div class="cg-over"><span class="cg-cat">Indo-Western</span><span class="cg-nm">Cape Palazzo Set</span></div>
+        <button class="cg-plus" aria-label="View"><i class="fa-solid fa-plus"></i></button>
+      </div>
+      <div class="cg" data-c="festive" data-name="Festive Kurta Set">
+        <img src="https://images.unsplash.com/photo-1591264370530-df3ea4c84ef2?w=700&auto=format&fit=crop&q=85" alt="Festive" loading="lazy"/>
+        <div class="cg-over"><span class="cg-cat">Festive</span><span class="cg-nm">Festive Kurta Set</span></div>
+        <button class="cg-plus" aria-label="View"><i class="fa-solid fa-plus"></i></button>
+      </div>
+      <div class="cg" data-c="saree" data-name="Kanjivaram Drape">
+        <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=700&auto=format&fit=crop&q=85" alt="Saree" loading="lazy"/>
+        <div class="cg-over"><span class="cg-cat">Sarees</span><span class="cg-nm">Kanjivaram Drape</span></div>
+        <button class="cg-plus" aria-label="View"><i class="fa-solid fa-plus"></i></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div id="lb" class="lb">
+  <div class="lb-bg" id="lb-bg"></div>
+  <button class="lb-close" id="lb-close" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+  <button class="lb-arrow lb-prev" id="lb-prev" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
+  <button class="lb-arrow lb-next" id="lb-next" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
+  <div class="lb-stage" id="lb-stage"><img id="lb-img" src="" alt=""/></div>
+  <div class="lb-caption"><span id="lb-label"></span><span id="lb-counter"></span></div>
+</div>
+
+<!-- WHY -->
+<section class="why">
+  <div class="wrap">
+    <div class="sec-hd" data-aos="up">
+      <div class="sec-tag">Why JAZ</div>
+      <h2 class="sec-title">Reasons Women <em>Love</em> Us</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-card" data-aos="up" data-delay="0"><div class="wc-ico"><i class="fa-solid fa-crown"></i></div><h4>Bridal Expertise</h4><p>12+ years creating unforgettable wedding looks in Mumbai.</p></div>
+      <div class="why-card" data-aos="up" data-delay="80"><div class="wc-ico"><i class="fa-solid fa-gem"></i></div><h4>Premium Fabrics</h4><p>Banarasi silk, Kanjivaram, Organza from India's finest mills.</p></div>
+      <div class="why-card" data-aos="up" data-delay="160"><div class="wc-ico"><i class="fa-solid fa-ruler"></i></div><h4>Perfect Fit</h4><p>Multiple fittings until your silhouette is absolutely flawless.</p></div>
+      <div class="why-card" data-aos="up" data-delay="240"><div class="wc-ico"><i class="fa-solid fa-palette"></i></div><h4>Custom Designs</h4><p>From sketch to reality — your dream outfit brought to life.</p></div>
+      <div class="why-card" data-aos="up" data-delay="320"><div class="wc-ico"><i class="fa-solid fa-user-tie"></i></div><h4>Personal Styling</h4><p>One-on-one sessions that truly understand your vision.</p></div>
+      <div class="why-card" data-aos="up" data-delay="400"><div class="wc-ico"><i class="fa-solid fa-wand-magic-sparkles"></i></div><h4>Trend Forward</h4><p>Global runway sensibility merged with Indian heritage.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials" class="testi">
+  <div class="wrap">
+    <div class="sec-hd" data-aos="up">
+      <div class="sec-tag">Love Notes</div>
+      <h2 class="sec-title">What Our Brides <em>Say</em></h2>
+    </div>
+    <div class="testi-wrap" data-aos="up">
+      <div class="testi-vp">
+        <div class="testi-rail" id="testi-rail">
+          <div class="tc"><div class="tc-stars">★★★★★</div><p>"JAZ made my wedding the most beautiful day of my life. My lehenga was absolutely breathtaking — every guest was stunned. The craftsmanship and personal attention is unmatched in Mumbai."</p><div class="tc-by"><img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Priya"/><div><strong>Priya Sharma</strong><span>Bridal Client</span></div></div></div>
+          <div class="tc"><div class="tc-stars">★★★★★</div><p>"Been coming to JAZ for 4 years. The fabric quality and craftsmanship is outstanding. They always deliver beyond expectations — truly a luxury experience unlike any other boutique."</p><div class="tc-by"><img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Nisha"/><div><strong>Nisha Mehta</strong><span>Regular Client</span></div></div></div>
+          <div class="tc"><div class="tc-stars">★★★★★</div><p>"From first consultation to final fitting — every moment was pure luxury. They listened to every wish and created a bridal look far beyond my wildest dreams. Absolutely magical!"</p><div class="tc-by"><img src="https://randomuser.me/api/portraits/women/23.jpg" alt="Ruchika"/><div><strong>Ruchika Patel</strong><span>Bridal Client</span></div></div></div>
+          <div class="tc"><div class="tc-stars">★★★★★</div><p>"My indo-western dress was the absolute showstopper! Incredible embroidery, perfect fit, delivered on time. JAZ is easily the best boutique in Andheri — pure class and elegance!"</p><div class="tc-by"><img src="https://randomuser.me/api/portraits/women/81.jpg" alt="Ananya"/><div><strong>Ananya Kapoor</strong><span>Fashion Client</span></div></div></div>
+          <div class="tc"><div class="tc-stars">★★★★★</div><p>"Got my entire bridal trousseau made at JAZ. The studio ambience is so luxurious and the team so passionate. Worth every penny for this level of perfection and care!"</p><div class="tc-by"><img src="https://randomuser.me/api/portraits/women/12.jpg" alt="Divya"/><div><strong>Divya Rao</strong><span>Bridal Client</span></div></div></div>
+        </div>
+      </div>
+      <div class="testi-ctrl">
+        <button id="tc-prev" aria-label="Previous"><i class="fa-solid fa-arrow-left"></i></button>
+        <div id="tc-dots" class="tc-dots"></div>
+        <button id="tc-next" aria-label="Next"><i class="fa-solid fa-arrow-right"></i></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section id="booking" class="booking">
+  <div class="wrap">
+    <div class="bk-grid">
+      <div class="bk-left" data-aos="left">
+        <div class="sec-tag">Book Now</div>
+        <h2 class="sec-title">Reserve Your<br><em>Free Session</em></h2>
+        <p class="bk-sub">Let us create something uniquely, beautifully yours. Walk in, sit down, and let the magic begin.</p>
+        <div class="bk-list">
+          <div class="bk-item"><i class="fa-solid fa-circle-check"></i>Free 30-min styling consultation</div>
+          <div class="bk-item"><i class="fa-solid fa-circle-check"></i>Fabric &amp; design guidance</div>
+          <div class="bk-item"><i class="fa-solid fa-circle-check"></i>Custom measurement session</div>
+          <div class="bk-item"><i class="fa-solid fa-circle-check"></i>Exclusive bridal package details</div>
+        </div>
+        <div class="bk-quick">
+          <a href="tel:+919876543210" class="bkq"><i class="fa-solid fa-phone"></i>Call Us</a>
+          <a href="https://wa.me/919876543210" target="_blank" class="bkq bkq-wa"><i class="fa-brands fa-whatsapp"></i>WhatsApp</a>
+        </div>
+      </div>
+      <div class="bk-form" data-aos="right">
+        <form id="bk-form" novalidate>
+          <div class="bf-row">
+            <div class="bf-f"><input type="text" id="fn" placeholder=" " required/><label for="fn">Full Name</label></div>
+            <div class="bf-f"><input type="tel" id="fp" placeholder=" " required/><label for="fp">Phone Number</label></div>
+          </div>
+          <div class="bf-row">
+            <div class="bf-f"><input type="email" id="fe" placeholder=" " required/><label for="fe">Email Address</label></div>
+            <div class="bf-f">
+              <select id="fo" required>
+                <option value="" disabled selected></option>
+                <option>Bridal Consultation</option>
+                <option>Custom Tailoring</option>
+                <option>Designer Saree</option>
+                <option>Lehenga Fitting</option>
+                <option>Party Wear</option>
+                <option>Fashion Consultation</option>
+              </select>
+              <label for="fo">Occasion Type</label>
+            </div>
+          </div>
+          <div class="bf-f"><input type="date" id="fd" required/><label for="fd" class="lbl-up">Preferred Date</label></div>
+          <div class="bf-f"><textarea id="fm" rows="3" placeholder=" "></textarea><label for="fm">Message (optional)</label></div>
+          <button type="submit" class="btn-primary btn-full"><i class="fa-solid fa-calendar-check"></i>Confirm Appointment</button>
+          <div class="bf-ok" id="bf-ok"><i class="fa-solid fa-circle-check"></i>Confirmed! We'll call you shortly.</div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <div class="wrap">
+    <div class="sec-hd" data-aos="up">
+      <div class="sec-tag">Visit Us</div>
+      <h2 class="sec-title">Come Say <em>Hello</em></h2>
+    </div>
+    <div class="ct-grid">
+      <div class="ct-cards" data-aos="left">
+        <div class="ctc"><div class="ctc-ico"><i class="fa-solid fa-location-dot"></i></div><div><h5>Studio Address</h5><p>Andheri East, Mumbai, Maharashtra – 400069</p></div></div>
+        <div class="ctc"><div class="ctc-ico"><i class="fa-solid fa-phone"></i></div><div><h5>Phone</h5><a href="tel:+919876543210">+91 98765 43210</a></div></div>
+        <div class="ctc"><div class="ctc-ico"><i class="fa-regular fa-envelope"></i></div><div><h5>Email</h5><a href="mailto:hello@jazfashion.in">hello@jazfashion.in</a></div></div>
+        <div class="ctc"><div class="ctc-ico"><i class="fa-regular fa-clock"></i></div><div><h5>Studio Hours</h5><p>Monday – Saturday · 10:00 AM – 8:00 PM</p></div></div>
+        <a href="https://wa.me/919876543210" target="_blank" class="ct-wa"><i class="fa-brands fa-whatsapp"></i>Chat on WhatsApp</a>
+      </div>
+      <div class="ct-map" data-aos="right">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3769.8!2d72.8496!3d19.1136!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c9b888888888%3A0x0!2zMTnCsDA2JzQ5LjAiTiA3MsKwNTAnNTguNiJF!5e0!3m2!1sen!2sin!4v1680000000000!5m2!1sen!2sin" width="100%" height="440" style="border:0" allowfullscreen loading="lazy" title="JAZ Studio Location"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="ft-inner">
+    <div class="wrap">
+      <div class="ft-grid">
+        <div class="ft-brand">
+          <div class="ft-logo">JAZ<span>THE FASHION STUDIO</span></div>
+          <p>Mumbai's most iconic destination for bespoke bridal couture, designer ethnic wear &amp; luxury tailoring. Andheri East.</p>
+          <div class="ft-soc">
+            <a href="https://instagram.com" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://facebook.com" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://pinterest.com" target="_blank" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+            <a href="https://wa.me/919876543210" target="_blank" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="ft-col">
+          <h5>Navigate</h5>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#collections">Collections</a></li>
+            <li><a href="#testimonials">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="ft-col">
+          <h5>Services</h5>
+          <ul>
+            <li><a href="#services">Bridal Couture</a></li>
+            <li><a href="#services">Designer Sarees</a></li>
+            <li><a href="#services">Lehenga Collection</a></li>
+            <li><a href="#services">Indo-Western</a></li>
+            <li><a href="#services">Custom Tailoring</a></li>
+            <li><a href="#services">Party Wear</a></li>
+          </ul>
+        </div>
+        <div class="ft-col">
+          <h5>Stay in the Loop</h5>
+          <p class="ft-nl-txt">New collections &amp; exclusive offers.</p>
+          <div class="ft-nl">
+            <input type="email" placeholder="Your email address" id="nl-email"/>
+            <button id="nl-btn"><i class="fa-solid fa-paper-plane"></i></button>
+          </div>
+          <div class="ft-contact-mini">
+            <p><i class="fa-solid fa-location-dot"></i>Andheri East, Mumbai</p>
+            <p><i class="fa-solid fa-phone"></i>+91 98765 43210</p>
+            <p><i class="fa-regular fa-clock"></i>Mon–Sat · 10am–8pm</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="ft-line"></div>
+  <div class="ft-base">
+    <div class="wrap ft-base-row">
+      <p>© 2024 JAZ The Fashion Studio. All rights reserved. Made with <i class="fa-solid fa-heart"></i> in Mumbai.</p>
+      <div class="ft-base-links"><a href="#">Privacy</a><a href="#">Terms</a></div>
+    </div>
+  </div>
+</footer>
+
+<!-- FLOATING BUTTONS -->
+<a href="https://wa.me/919876543210" target="_blank" class="fab-wa" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+<a href="#booking" class="fab-bk" id="fab-bk"><i class="fa-solid fa-calendar-check"></i><span>Book Now</span></a>
+<button class="fab-top" id="fab-top" aria-label="Back to top"><i class="fa-solid fa-chevron-up"></i></button>
+
+<script src="script.js"></script>
+</body>
+</html>
